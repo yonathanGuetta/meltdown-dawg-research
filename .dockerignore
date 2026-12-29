@@ -1,0 +1,5 @@
+.git
+external
+build
+.venv
+__pycache__
