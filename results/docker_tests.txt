@@ -1,0 +1,10 @@
+[PASS] Cold miss
+[PASS] Repeated hit
+[PASS] Cache line boundaries
+[PASS] Independent sets
+[PASS] LRU replacement
+[PASS] Statistics
+[PASS] Reset
+[PASS] Invalid configuration
+
+All 8 tests passed.

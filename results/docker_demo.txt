@@ -1,0 +1,25 @@
+================================
+ BASELINE CACHE SIMULATOR
+================================
+Policy: LRU
+Sets: 4
+Ways: 2
+Line size: 64 bytes
+Capacity: 512 bytes
+
+Access 0x0000 -> MISS
+Access 0x0040 -> MISS
+Access 0x0000 -> HIT
+Access 0x0040 -> HIT
+Access 0x0100 -> MISS
+Access 0x0000 -> HIT
+Access 0x0200 -> MISS
+Access 0x0100 -> MISS
+
+========== RESULTS ==========
+Accesses:  8
+Hits:      3
+Misses:    5
+Evictions: 2
+Hit rate:  37.50%
+=============================
